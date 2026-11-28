@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9138 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python · ⭐ 148k | 2026-11-28 |
+| #9139 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown · ⭐ 566k | 2026-11-28 |
 ---
 
 ## 🎭 Selection Process
@@ -9226,3 +9226,4 @@ If you need permission, you're thinking too much.
 | 9136 | 2026-11-27 22:20:02 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ✅ readme_only (136506⭐ C++) | [reels/reel_9136_ggml-org-llama.cpp](reels/reel_9136_ggml-org-llama.cpp) |
 | 9137 | 2026-11-28 04:04:36 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (211230⭐ Python) | [reels/reel_9137_yt-dlp-yt-dlp](reels/reel_9137_yt-dlp-yt-dlp) |
 | 9138 | 2026-11-28 12:58:22 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (148992⭐ Python) | [reels/reel_9138_Comfy-Org-ComfyUI](reels/reel_9138_Comfy-Org-ComfyUI) |
+| 9139 | 2026-11-28 20:49:27 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (566175⭐ Markdown) | [reels/reel_9139_codecrafters-io-build-your-own-x](reels/reel_9139_codecrafters-io-build-your-own-x) |
