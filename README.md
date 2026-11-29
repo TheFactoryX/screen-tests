@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9139 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown · ⭐ 566k | 2026-11-28 |
+| #9140 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | Svelte · ⭐ 159k | 2026-11-29 |
 ---
 
 ## 🎭 Selection Process
@@ -9227,3 +9227,4 @@ If you need permission, you're thinking too much.
 | 9137 | 2026-11-28 04:04:36 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (211230⭐ Python) | [reels/reel_9137_yt-dlp-yt-dlp](reels/reel_9137_yt-dlp-yt-dlp) |
 | 9138 | 2026-11-28 12:58:22 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (148992⭐ Python) | [reels/reel_9138_Comfy-Org-ComfyUI](reels/reel_9138_Comfy-Org-ComfyUI) |
 | 9139 | 2026-11-28 20:49:27 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (566175⭐ Markdown) | [reels/reel_9139_codecrafters-io-build-your-own-x](reels/reel_9139_codecrafters-io-build-your-own-x) |
+| 9140 | 2026-11-29 01:51:45 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (159753⭐ Svelte) | [reels/reel_9140_open-webui-open-webui](reels/reel_9140_open-webui-open-webui) |
