@@ -1,0 +1,24 @@
+{
+  "reel_number": 9141,
+  "recorded": "2026-11-29 09:50:43 UTC",
+  "repository": {
+    "full_name": "nwverse/persona",
+    "url": "https://github.com/nwverse/persona",
+    "clone_url": "https://github.com/nwverse/persona.git",
+    "stars": 463,
+    "language": "Go",
+    "size_kb": 1943151
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "readme_only",
+    "size_mb": 1897,
+    "duration_seconds": 0.000142
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": "Go",
+    "director_note": "A Go repository. 463 stars."
+  }
+}
