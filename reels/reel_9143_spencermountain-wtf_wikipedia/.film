@@ -1,0 +1,24 @@
+{
+  "reel_number": 9143,
+  "recorded": "2026-11-30 00:47:52 UTC",
+  "repository": {
+    "full_name": "spencermountain/wtf_wikipedia",
+    "url": "https://github.com/spencermountain/wtf_wikipedia",
+    "clone_url": "https://github.com/spencermountain/wtf_wikipedia.git",
+    "stars": 860,
+    "language": "JavaScript",
+    "size_kb": 21504
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "full",
+    "size_mb": 21,
+    "duration_seconds": 1.418805
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": "JavaScript",
+    "director_note": "A JavaScript repository. 860 stars."
+  }
+}

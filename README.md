@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9142 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript · ⭐ 312k | 2026-11-29 |
+| #9143 | [spencermountain/wtf_wikipedia](https://github.com/spencermountain/wtf_wikipedia) | JavaScript · ⭐ 860 | 2026-11-30 |
 ---
 
 ## 🎭 Selection Process
@@ -9230,3 +9230,4 @@ If you need permission, you're thinking too much.
 | 9140 | 2026-11-29 01:51:45 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (159753⭐ Svelte) | [reels/reel_9140_open-webui-open-webui](reels/reel_9140_open-webui-open-webui) |
 | 9141 | 2026-11-29 09:50:43 | [nwverse/persona](https://github.com/nwverse/persona) | ✅ readme_only (463⭐ Go) | [reels/reel_9141_nwverse-persona](reels/reel_9141_nwverse-persona) |
 | 9142 | 2026-11-29 18:30:21 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (312877⭐ JavaScript) | [reels/reel_9142_affaan-m-ECC](reels/reel_9142_affaan-m-ECC) |
+| 9143 | 2026-11-30 00:47:52 | [spencermountain/wtf_wikipedia](https://github.com/spencermountain/wtf_wikipedia) | ✅ full (860⭐ JavaScript) | [reels/reel_9143_spencermountain-wtf_wikipedia](reels/reel_9143_spencermountain-wtf_wikipedia) |
