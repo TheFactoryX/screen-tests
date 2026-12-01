@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9145 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python · ⭐ 211k | 2026-11-30 |
+| #9146 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Python · ⭐ 150k | 2026-12-01 |
 ---
 
 ## 🎭 Selection Process
@@ -9233,3 +9233,4 @@ If you need permission, you're thinking too much.
 | 9143 | 2026-11-30 00:47:52 | [spencermountain/wtf_wikipedia](https://github.com/spencermountain/wtf_wikipedia) | ✅ full (860⭐ JavaScript) | [reels/reel_9143_spencermountain-wtf_wikipedia](reels/reel_9143_spencermountain-wtf_wikipedia) |
 | 9144 | 2026-11-30 09:25:48 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (159853⭐ Svelte) | [reels/reel_9144_open-webui-open-webui](reels/reel_9144_open-webui-open-webui) |
 | 9145 | 2026-11-30 22:49:20 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (211892⭐ Python) | [reels/reel_9145_yt-dlp-yt-dlp](reels/reel_9145_yt-dlp-yt-dlp) |
+| 9146 | 2026-12-01 11:27:53 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ✅ readme_only (150229⭐ Python) | [reels/reel_9146_langchain-ai-langchain](reels/reel_9146_langchain-ai-langchain) |
