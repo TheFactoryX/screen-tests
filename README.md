@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9146 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Python · ⭐ 150k | 2026-12-01 |
+| #9147 | [opsmill/infrahub](https://github.com/opsmill/infrahub) | Python · ⭐ 554 | 2026-12-02 |
 ---
 
 ## 🎭 Selection Process
@@ -9234,3 +9234,4 @@ If you need permission, you're thinking too much.
 | 9144 | 2026-11-30 09:25:48 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (159853⭐ Svelte) | [reels/reel_9144_open-webui-open-webui](reels/reel_9144_open-webui-open-webui) |
 | 9145 | 2026-11-30 22:49:20 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (211892⭐ Python) | [reels/reel_9145_yt-dlp-yt-dlp](reels/reel_9145_yt-dlp-yt-dlp) |
 | 9146 | 2026-12-01 11:27:53 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ✅ readme_only (150229⭐ Python) | [reels/reel_9146_langchain-ai-langchain](reels/reel_9146_langchain-ai-langchain) |
+| 9147 | 2026-12-02 09:19:03 | [opsmill/infrahub](https://github.com/opsmill/infrahub) | ✅ shallow (554⭐ Python) | [reels/reel_9147_opsmill-infrahub](reels/reel_9147_opsmill-infrahub) |
