@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9147 | [opsmill/infrahub](https://github.com/opsmill/infrahub) | Python · ⭐ 554 | 2026-12-02 |
+| #9148 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python · ⭐ 502k | 2026-12-03 |
 ---
 
 ## 🎭 Selection Process
@@ -9235,3 +9235,4 @@ If you need permission, you're thinking too much.
 | 9145 | 2026-11-30 22:49:20 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (211892⭐ Python) | [reels/reel_9145_yt-dlp-yt-dlp](reels/reel_9145_yt-dlp-yt-dlp) |
 | 9146 | 2026-12-01 11:27:53 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ✅ readme_only (150229⭐ Python) | [reels/reel_9146_langchain-ai-langchain](reels/reel_9146_langchain-ai-langchain) |
 | 9147 | 2026-12-02 09:19:03 | [opsmill/infrahub](https://github.com/opsmill/infrahub) | ✅ shallow (554⭐ Python) | [reels/reel_9147_opsmill-infrahub](reels/reel_9147_opsmill-infrahub) |
+| 9148 | 2026-12-03 11:53:22 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (502732⭐ Python) | [reels/reel_9148_public-apis-public-apis](reels/reel_9148_public-apis-public-apis) |
