@@ -1,0 +1,24 @@
+{
+  "reel_number": 9149,
+  "recorded": "2026-12-04 07:30:45 UTC",
+  "repository": {
+    "full_name": "Amlogic-NN/amlnn-model-playground",
+    "url": "https://github.com/Amlogic-NN/amlnn-model-playground",
+    "clone_url": "https://github.com/Amlogic-NN/amlnn-model-playground.git",
+    "stars": 15,
+    "language": "C++",
+    "size_kb": 584499
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "readme_only",
+    "size_mb": 570,
+    "duration_seconds": 0.000112
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": "C++",
+    "director_note": "A C++ repository. 15 stars."
+  }
+}
