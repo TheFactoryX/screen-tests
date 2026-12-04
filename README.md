@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9149 | [Amlogic-NN/amlnn-model-playground](https://github.com/Amlogic-NN/amlnn-model-playground) | C++ · ⭐ 15 | 2026-12-04 |
+| #9150 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | None · ⭐ 343k | 2026-12-04 |
 ---
 
 ## 🎭 Selection Process
@@ -9237,3 +9237,4 @@ If you need permission, you're thinking too much.
 | 9147 | 2026-12-02 09:19:03 | [opsmill/infrahub](https://github.com/opsmill/infrahub) | ✅ shallow (554⭐ Python) | [reels/reel_9147_opsmill-infrahub](reels/reel_9147_opsmill-infrahub) |
 | 9148 | 2026-12-03 11:53:22 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (502732⭐ Python) | [reels/reel_9148_public-apis-public-apis](reels/reel_9148_public-apis-public-apis) |
 | 9149 | 2026-12-04 07:30:45 | [Amlogic-NN/amlnn-model-playground](https://github.com/Amlogic-NN/amlnn-model-playground) | ✅ readme_only (15⭐ C++) | [reels/reel_9149_Amlogic-NN-amlnn-model-playground](reels/reel_9149_Amlogic-NN-amlnn-model-playground) |
+| 9150 | 2026-12-04 16:24:59 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (343104⭐ None) | [reels/reel_9150_awesome-selfhosted-awesome-selfhosted](reels/reel_9150_awesome-selfhosted-awesome-selfhosted) |
