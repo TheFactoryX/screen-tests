@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9152 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python · ⭐ 502k | 2026-12-05 |
+| #9153 | [ptjworks/resume-form-assistant-plugin](https://github.com/ptjworks/resume-form-assistant-plugin) | JavaScript · ⭐ 176 | 2026-12-05 |
 ---
 
 ## 🎭 Selection Process
@@ -9240,3 +9240,4 @@ If you need permission, you're thinking too much.
 | 9150 | 2026-12-04 16:24:59 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (343104⭐ None) | [reels/reel_9150_awesome-selfhosted-awesome-selfhosted](reels/reel_9150_awesome-selfhosted-awesome-selfhosted) |
 | 9151 | 2026-12-04 23:25:43 | [pierrecinema/ai-music-studio](https://github.com/pierrecinema/ai-music-studio) | ✅ shallow (107⭐ TypeScript) | [reels/reel_9151_pierrecinema-ai-music-studio](reels/reel_9151_pierrecinema-ai-music-studio) |
 | 9152 | 2026-12-05 04:36:29 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (502991⭐ Python) | [reels/reel_9152_public-apis-public-apis](reels/reel_9152_public-apis-public-apis) |
+| 9153 | 2026-12-05 13:46:28 | [ptjworks/resume-form-assistant-plugin](https://github.com/ptjworks/resume-form-assistant-plugin) | ✅ full (176⭐ JavaScript) | [reels/reel_9153_ptjworks-resume-form-assistant-plugin](reels/reel_9153_ptjworks-resume-form-assistant-plugin) |
