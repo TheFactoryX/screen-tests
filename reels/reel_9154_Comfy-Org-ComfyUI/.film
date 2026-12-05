@@ -1,0 +1,24 @@
+{
+  "reel_number": 9154,
+  "recorded": "2026-12-05 21:42:34 UTC",
+  "repository": {
+    "full_name": "Comfy-Org/ComfyUI",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "clone_url": "https://github.com/Comfy-Org/ComfyUI.git",
+    "stars": 150093,
+    "language": "Python",
+    "size_kb": 109719
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "shallow",
+    "size_mb": 107,
+    "duration_seconds": 1.162117
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 150093 stars."
+  }
+}
