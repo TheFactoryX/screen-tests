@@ -1,0 +1,24 @@
+{
+  "reel_number": 9157,
+  "recorded": "2026-12-06 19:26:59 UTC",
+  "repository": {
+    "full_name": "jobright-ai/2026-Software-Engineer-Internship",
+    "url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship",
+    "clone_url": "https://github.com/jobright-ai/2026-Software-Engineer-Internship.git",
+    "stars": 143,
+    "language": null,
+    "size_kb": 11657
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "full",
+    "size_mb": 11,
+    "duration_seconds": 0.800667
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": null,
+    "director_note": "A None repository. 143 stars."
+  }
+}

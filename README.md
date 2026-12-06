@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9156 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | TypeScript · ⭐ 162k | 2026-12-06 |
+| #9157 | [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) | None · ⭐ 143 | 2026-12-06 |
 ---
 
 ## 🎭 Selection Process
@@ -9244,3 +9244,4 @@ If you need permission, you're thinking too much.
 | 9154 | 2026-12-05 21:42:34 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (150093⭐ Python) | [reels/reel_9154_Comfy-Org-ComfyUI](reels/reel_9154_Comfy-Org-ComfyUI) |
 | 9155 | 2026-12-06 02:46:51 | [opentimestamps/nist-inject](https://github.com/opentimestamps/nist-inject) | ✅ readme_only (22⭐ None) | [reels/reel_9155_opentimestamps-nist-inject](reels/reel_9155_opentimestamps-nist-inject) |
 | 9156 | 2026-12-06 11:23:16 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ✅ full (162768⭐ TypeScript) | [reels/reel_9156_clash-verge-rev-clash-verge-rev](reels/reel_9156_clash-verge-rev-clash-verge-rev) |
+| 9157 | 2026-12-06 19:26:59 | [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) | ✅ full (143⭐ None) | [reels/reel_9157_jobright-ai-2026-Software-Engineer-Internship](reels/reel_9157_jobright-ai-2026-Software-Engineer-Internship) |
