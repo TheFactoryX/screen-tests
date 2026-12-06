@@ -1,0 +1,24 @@
+{
+  "reel_number": 9155,
+  "recorded": "2026-12-06 02:46:51 UTC",
+  "repository": {
+    "full_name": "opentimestamps/nist-inject",
+    "url": "https://github.com/opentimestamps/nist-inject",
+    "clone_url": "https://github.com/opentimestamps/nist-inject.git",
+    "stars": 22,
+    "language": null,
+    "size_kb": 2600464
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "readme_only",
+    "size_mb": 2539,
+    "duration_seconds": 0.000143
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": null,
+    "director_note": "A None repository. 22 stars."
+  }
+}
