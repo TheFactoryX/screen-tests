@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9158 | [bq2015/FreeProxies](https://github.com/bq2015/FreeProxies) | None · ⭐ 969 | 2026-12-07 |
+| #9159 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | Python · ⭐ 157k | 2026-12-07 |
 ---
 
 ## 🎭 Selection Process
@@ -9246,3 +9246,4 @@ If you need permission, you're thinking too much.
 | 9156 | 2026-12-06 11:23:16 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ✅ full (162768⭐ TypeScript) | [reels/reel_9156_clash-verge-rev-clash-verge-rev](reels/reel_9156_clash-verge-rev-clash-verge-rev) |
 | 9157 | 2026-12-06 19:26:59 | [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) | ✅ full (143⭐ None) | [reels/reel_9157_jobright-ai-2026-Software-Engineer-Internship](reels/reel_9157_jobright-ai-2026-Software-Engineer-Internship) |
 | 9158 | 2026-12-07 01:24:40 | [bq2015/FreeProxies](https://github.com/bq2015/FreeProxies) | ✅ full (969⭐ None) | [reels/reel_9158_bq2015-FreeProxies](reels/reel_9158_bq2015-FreeProxies) |
+| 9159 | 2026-12-07 10:14:22 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157135⭐ Python) | [reels/reel_9159_langflow-ai-langflow](reels/reel_9159_langflow-ai-langflow) |
