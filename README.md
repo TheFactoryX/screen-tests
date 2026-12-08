@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9160 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python · ⭐ 213k | 2026-12-07 |
+| #9161 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust · ⭐ 123k | 2026-12-08 |
 ---
 
 ## 🎭 Selection Process
@@ -9248,3 +9248,4 @@ If you need permission, you're thinking too much.
 | 9158 | 2026-12-07 01:24:40 | [bq2015/FreeProxies](https://github.com/bq2015/FreeProxies) | ✅ full (969⭐ None) | [reels/reel_9158_bq2015-FreeProxies](reels/reel_9158_bq2015-FreeProxies) |
 | 9159 | 2026-12-07 10:14:22 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157135⭐ Python) | [reels/reel_9159_langflow-ai-langflow](reels/reel_9159_langflow-ai-langflow) |
 | 9160 | 2026-12-07 23:51:29 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (213687⭐ Python) | [reels/reel_9160_yt-dlp-yt-dlp](reels/reel_9160_yt-dlp-yt-dlp) |
+| 9161 | 2026-12-08 09:50:03 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | ✅ readme_only (123800⭐ Rust) | [reels/reel_9161_pbakaus-impeccable](reels/reel_9161_pbakaus-impeccable) |
