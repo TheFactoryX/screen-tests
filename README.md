@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9162 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | Python · ⭐ 291k | 2026-12-08 |
+| #9163 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | None · ⭐ 344k | 2026-12-09 |
 ---
 
 ## 🎭 Selection Process
@@ -9250,3 +9250,4 @@ If you need permission, you're thinking too much.
 | 9160 | 2026-12-07 23:51:29 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (213687⭐ Python) | [reels/reel_9160_yt-dlp-yt-dlp](reels/reel_9160_yt-dlp-yt-dlp) |
 | 9161 | 2026-12-08 09:50:03 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | ✅ readme_only (123800⭐ Rust) | [reels/reel_9161_pbakaus-impeccable](reels/reel_9161_pbakaus-impeccable) |
 | 9162 | 2026-12-08 21:44:19 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (291222⭐ Python) | [reels/reel_9162_practical-tutorials-project-based-learning](reels/reel_9162_practical-tutorials-project-based-learning) |
+| 9163 | 2026-12-09 06:11:43 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (344499⭐ None) | [reels/reel_9163_awesome-selfhosted-awesome-selfhosted](reels/reel_9163_awesome-selfhosted-awesome-selfhosted) |
