@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9164 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown · ⭐ 568k | 2026-12-09 |
+| #9165 | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | C++ · ⭐ 6k | 2026-12-10 |
 ---
 
 ## 🎭 Selection Process
@@ -9252,3 +9252,4 @@ If you need permission, you're thinking too much.
 | 9162 | 2026-12-08 21:44:19 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (291222⭐ Python) | [reels/reel_9162_practical-tutorials-project-based-learning](reels/reel_9162_practical-tutorials-project-based-learning) |
 | 9163 | 2026-12-09 06:11:43 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (344499⭐ None) | [reels/reel_9163_awesome-selfhosted-awesome-selfhosted](reels/reel_9163_awesome-selfhosted-awesome-selfhosted) |
 | 9164 | 2026-12-09 21:00:33 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (568348⭐ Markdown) | [reels/reel_9164_codecrafters-io-build-your-own-x](reels/reel_9164_codecrafters-io-build-your-own-x) |
+| 9165 | 2026-12-10 09:33:55 | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | ✅ shallow (6446⭐ C++) | [reels/reel_9165_Eglantine-Community-Eglantine](reels/reel_9165_Eglantine-Community-Eglantine) |
