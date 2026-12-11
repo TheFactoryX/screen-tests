@@ -1,0 +1,24 @@
+{
+  "reel_number": 9167,
+  "recorded": "2026-12-11 18:59:45 UTC",
+  "repository": {
+    "full_name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "clone_url": "https://github.com/earendil-works/pi.git",
+    "stars": 126768,
+    "language": "TypeScript",
+    "size_kb": 168100
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "shallow",
+    "size_mb": 164,
+    "duration_seconds": 4.399861
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 126768 stars."
+  }
+}
