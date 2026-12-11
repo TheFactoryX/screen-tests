@@ -1,0 +1,24 @@
+{
+  "reel_number": 9166,
+  "recorded": "2026-12-11 02:53:31 UTC",
+  "repository": {
+    "full_name": "langflow-ai/langflow",
+    "url": "https://github.com/langflow-ai/langflow",
+    "clone_url": "https://github.com/langflow-ai/langflow.git",
+    "stars": 157219,
+    "language": "Python",
+    "size_kb": 1802688
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "readme_only",
+    "size_mb": 1760,
+    "duration_seconds": 0.000128
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 157219 stars."
+  }
+}

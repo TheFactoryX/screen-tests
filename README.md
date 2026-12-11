@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9165 | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | C++ · ⭐ 6k | 2026-12-10 |
+| #9166 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | Python · ⭐ 157k | 2026-12-11 |
 ---
 
 ## 🎭 Selection Process
@@ -9253,3 +9253,4 @@ If you need permission, you're thinking too much.
 | 9163 | 2026-12-09 06:11:43 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (344499⭐ None) | [reels/reel_9163_awesome-selfhosted-awesome-selfhosted](reels/reel_9163_awesome-selfhosted-awesome-selfhosted) |
 | 9164 | 2026-12-09 21:00:33 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (568348⭐ Markdown) | [reels/reel_9164_codecrafters-io-build-your-own-x](reels/reel_9164_codecrafters-io-build-your-own-x) |
 | 9165 | 2026-12-10 09:33:55 | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | ✅ shallow (6446⭐ C++) | [reels/reel_9165_Eglantine-Community-Eglantine](reels/reel_9165_Eglantine-Community-Eglantine) |
+| 9166 | 2026-12-11 02:53:31 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157219⭐ Python) | [reels/reel_9166_langflow-ai-langflow](reels/reel_9166_langflow-ai-langflow) |
