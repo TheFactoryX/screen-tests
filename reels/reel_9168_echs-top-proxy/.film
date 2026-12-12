@@ -1,0 +1,24 @@
+{
+  "reel_number": 9168,
+  "recorded": "2026-12-12 10:03:23 UTC",
+  "repository": {
+    "full_name": "echs-top/proxy",
+    "url": "https://github.com/echs-top/proxy",
+    "clone_url": "https://github.com/echs-top/proxy.git",
+    "stars": 200,
+    "language": "JavaScript",
+    "size_kb": 350755
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "shallow",
+    "size_mb": 342,
+    "duration_seconds": 1.56214
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": "JavaScript",
+    "director_note": "A JavaScript repository. 200 stars."
+  }
+}
