@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9168 | [echs-top/proxy](https://github.com/echs-top/proxy) | JavaScript · ⭐ 200 | 2026-12-12 |
+| #9169 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | TypeScript · ⭐ 163k | 2026-12-13 |
 ---
 
 ## 🎭 Selection Process
@@ -9256,3 +9256,4 @@ If you need permission, you're thinking too much.
 | 9166 | 2026-12-11 02:53:31 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157219⭐ Python) | [reels/reel_9166_langflow-ai-langflow](reels/reel_9166_langflow-ai-langflow) |
 | 9167 | 2026-12-11 18:59:45 | [earendil-works/pi](https://github.com/earendil-works/pi) | ✅ shallow (126768⭐ TypeScript) | [reels/reel_9167_earendil-works-pi](reels/reel_9167_earendil-works-pi) |
 | 9168 | 2026-12-12 10:03:23 | [echs-top/proxy](https://github.com/echs-top/proxy) | ✅ shallow (200⭐ JavaScript) | [reels/reel_9168_echs-top-proxy](reels/reel_9168_echs-top-proxy) |
+| 9169 | 2026-12-13 01:59:46 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ✅ full (163983⭐ TypeScript) | [reels/reel_9169_clash-verge-rev-clash-verge-rev](reels/reel_9169_clash-verge-rev-clash-verge-rev) |

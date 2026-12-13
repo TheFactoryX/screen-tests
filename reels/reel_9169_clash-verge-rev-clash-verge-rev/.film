@@ -1,0 +1,24 @@
+{
+  "reel_number": 9169,
+  "recorded": "2026-12-13 01:59:46 UTC",
+  "repository": {
+    "full_name": "clash-verge-rev/clash-verge-rev",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "clone_url": "https://github.com/clash-verge-rev/clash-verge-rev.git",
+    "stars": 163983,
+    "language": "TypeScript",
+    "size_kb": 92324
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "full",
+    "size_mb": 90,
+    "duration_seconds": 3.900167
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 163983 stars."
+  }
+}
