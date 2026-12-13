@@ -1,0 +1,24 @@
+{
+  "reel_number": 9170,
+  "recorded": "2026-12-13 15:51:23 UTC",
+  "repository": {
+    "full_name": "open-webui/open-webui",
+    "url": "https://github.com/open-webui/open-webui",
+    "clone_url": "https://github.com/open-webui/open-webui.git",
+    "stars": 160961,
+    "language": "Svelte",
+    "size_kb": 994244
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "readme_only",
+    "size_mb": 970,
+    "duration_seconds": 0.00011
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "Svelte",
+    "director_note": "A Svelte repository. 160961 stars."
+  }
+}
