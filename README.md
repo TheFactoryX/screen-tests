@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9170 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | Svelte · ⭐ 160k | 2026-12-13 |
+| #9171 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Python · ⭐ 150k | 2026-12-14 |
 ---
 
 ## 🎭 Selection Process
@@ -9258,3 +9258,4 @@ If you need permission, you're thinking too much.
 | 9168 | 2026-12-12 10:03:23 | [echs-top/proxy](https://github.com/echs-top/proxy) | ✅ shallow (200⭐ JavaScript) | [reels/reel_9168_echs-top-proxy](reels/reel_9168_echs-top-proxy) |
 | 9169 | 2026-12-13 01:59:46 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ✅ full (163983⭐ TypeScript) | [reels/reel_9169_clash-verge-rev-clash-verge-rev](reels/reel_9169_clash-verge-rev-clash-verge-rev) |
 | 9170 | 2026-12-13 15:51:23 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (160961⭐ Svelte) | [reels/reel_9170_open-webui-open-webui](reels/reel_9170_open-webui-open-webui) |
+| 9171 | 2026-12-14 06:03:14 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ✅ readme_only (150764⭐ Python) | [reels/reel_9171_langchain-ai-langchain](reels/reel_9171_langchain-ai-langchain) |
