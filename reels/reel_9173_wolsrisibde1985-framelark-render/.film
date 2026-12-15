@@ -1,0 +1,24 @@
+{
+  "reel_number": 9173,
+  "recorded": "2026-12-15 20:53:32 UTC",
+  "repository": {
+    "full_name": "wolsrisibde1985/framelark-render",
+    "url": "https://github.com/wolsrisibde1985/framelark-render",
+    "clone_url": "https://github.com/wolsrisibde1985/framelark-render.git",
+    "stars": 112,
+    "language": null,
+    "size_kb": 9787
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "full",
+    "size_mb": 9,
+    "duration_seconds": 1.384594
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": null,
+    "director_note": "A None repository. 112 stars."
+  }
+}
