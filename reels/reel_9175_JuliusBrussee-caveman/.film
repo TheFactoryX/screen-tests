@@ -1,0 +1,24 @@
+{
+  "reel_number": 9175,
+  "recorded": "2026-12-16 19:33:59 UTC",
+  "repository": {
+    "full_name": "JuliusBrussee/caveman",
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "clone_url": "https://github.com/JuliusBrussee/caveman.git",
+    "stars": 127071,
+    "language": "Go",
+    "size_kb": 25618
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "full",
+    "size_mb": 25,
+    "duration_seconds": 2.407137
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "Go",
+    "director_note": "A Go repository. 127071 stars."
+  }
+}

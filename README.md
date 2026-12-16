@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9174 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python · ⭐ 161k | 2026-12-16 |
+| #9175 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Go · ⭐ 127k | 2026-12-16 |
 ---
 
 ## 🎭 Selection Process
@@ -9262,3 +9262,4 @@ If you need permission, you're thinking too much.
 | 9172 | 2026-12-15 01:38:09 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (504863⭐ Python) | [reels/reel_9172_public-apis-public-apis](reels/reel_9172_public-apis-public-apis) |
 | 9173 | 2026-12-15 20:53:32 | [wolsrisibde1985/framelark-render](https://github.com/wolsrisibde1985/framelark-render) | ✅ full (112⭐ None) | [reels/reel_9173_wolsrisibde1985-framelark-render](reels/reel_9173_wolsrisibde1985-framelark-render) |
 | 9174 | 2026-12-16 09:25:06 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (161527⭐ Python) | [reels/reel_9174_Graphify-Labs-graphify](reels/reel_9174_Graphify-Labs-graphify) |
+| 9175 | 2026-12-16 19:33:59 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | ✅ full (127071⭐ Go) | [reels/reel_9175_JuliusBrussee-caveman](reels/reel_9175_JuliusBrussee-caveman) |
