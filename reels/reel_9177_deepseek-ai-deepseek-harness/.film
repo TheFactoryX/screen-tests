@@ -1,0 +1,24 @@
+{
+  "reel_number": 9177,
+  "recorded": "2026-12-17 07:17:11 UTC",
+  "repository": {
+    "full_name": "deepseek-ai/deepseek-harness",
+    "url": "https://github.com/deepseek-ai/deepseek-harness",
+    "clone_url": "https://github.com/deepseek-ai/deepseek-harness.git",
+    "stars": 296322,
+    "language": "TypeScript",
+    "size_kb": 488339
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "shallow",
+    "size_mb": 476,
+    "duration_seconds": 9.699779
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 296322 stars."
+  }
+}
