@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9179 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | Python · ⭐ 291k | 2026-12-17 |
+| #9180 | [NefMoto/NefMotoOpenSource](https://github.com/NefMoto/NefMotoOpenSource) | C# · ⭐ 151 | 2026-12-17 |
 ---
 
 ## 🎭 Selection Process
@@ -9267,3 +9267,4 @@ If you need permission, you're thinking too much.
 | 9177 | 2026-12-17 07:17:11 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ shallow (296322⭐ TypeScript) | [reels/reel_9177_deepseek-ai-deepseek-harness](reels/reel_9177_deepseek-ai-deepseek-harness) |
 | 9178 | 2026-12-17 14:31:05 | [laurentiu021/SystemManager](https://github.com/laurentiu021/SystemManager) | ✅ full (120⭐ C#) | [reels/reel_9178_laurentiu021-SystemManager](reels/reel_9178_laurentiu021-SystemManager) |
 | 9179 | 2026-12-17 19:20:22 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (291769⭐ Python) | [reels/reel_9179_practical-tutorials-project-based-learning](reels/reel_9179_practical-tutorials-project-based-learning) |
+| 9180 | 2026-12-17 22:56:47 | [NefMoto/NefMotoOpenSource](https://github.com/NefMoto/NefMotoOpenSource) | ✅ full (151⭐ C#) | [reels/reel_9180_NefMoto-NefMotoOpenSource](reels/reel_9180_NefMoto-NefMotoOpenSource) |
