@@ -1,0 +1,24 @@
+{
+  "reel_number": 9178,
+  "recorded": "2026-12-17 14:31:05 UTC",
+  "repository": {
+    "full_name": "laurentiu021/SystemManager",
+    "url": "https://github.com/laurentiu021/SystemManager",
+    "clone_url": "https://github.com/laurentiu021/SystemManager.git",
+    "stars": 120,
+    "language": "C#",
+    "size_kb": 71654
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "full",
+    "size_mb": 69,
+    "duration_seconds": 4.819357
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": "C#",
+    "director_note": "A C# repository. 120 stars."
+  }
+}
