@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9181 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | JavaScript · ⭐ 130k | 2026-12-18 |
+| #9182 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python · ⭐ 216k | 2026-12-18 |
 ---
 
 ## 🎭 Selection Process
@@ -9269,3 +9269,4 @@ If you need permission, you're thinking too much.
 | 9179 | 2026-12-17 19:20:22 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (291769⭐ Python) | [reels/reel_9179_practical-tutorials-project-based-learning](reels/reel_9179_practical-tutorials-project-based-learning) |
 | 9180 | 2026-12-17 22:56:47 | [NefMoto/NefMotoOpenSource](https://github.com/NefMoto/NefMotoOpenSource) | ✅ full (151⭐ C#) | [reels/reel_9180_NefMoto-NefMotoOpenSource](reels/reel_9180_NefMoto-NefMotoOpenSource) |
 | 9181 | 2026-12-18 01:58:15 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ✅ shallow (130431⭐ JavaScript) | [reels/reel_9181_Leonxlnx-taste-skill](reels/reel_9181_Leonxlnx-taste-skill) |
+| 9182 | 2026-12-18 07:56:21 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (216370⭐ Python) | [reels/reel_9182_yt-dlp-yt-dlp](reels/reel_9182_yt-dlp-yt-dlp) |

@@ -1,0 +1,24 @@
+{
+  "reel_number": 9182,
+  "recorded": "2026-12-18 07:56:21 UTC",
+  "repository": {
+    "full_name": "yt-dlp/yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "clone_url": "https://github.com/yt-dlp/yt-dlp.git",
+    "stars": 216370,
+    "language": "Python",
+    "size_kb": 65750
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "full",
+    "size_mb": 64,
+    "duration_seconds": 4.96881
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 216370 stars."
+  }
+}
