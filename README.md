@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9183 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python · ⭐ 151k | 2026-12-18 |
+| #9184 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python · ⭐ 162k | 2026-12-18 |
 ---
 
 ## 🎭 Selection Process
@@ -9271,3 +9271,4 @@ If you need permission, you're thinking too much.
 | 9181 | 2026-12-18 01:58:15 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ✅ shallow (130431⭐ JavaScript) | [reels/reel_9181_Leonxlnx-taste-skill](reels/reel_9181_Leonxlnx-taste-skill) |
 | 9182 | 2026-12-18 07:56:21 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (216370⭐ Python) | [reels/reel_9182_yt-dlp-yt-dlp](reels/reel_9182_yt-dlp-yt-dlp) |
 | 9183 | 2026-12-18 14:43:50 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (151895⭐ Python) | [reels/reel_9183_Comfy-Org-ComfyUI](reels/reel_9183_Comfy-Org-ComfyUI) |
+| 9184 | 2026-12-18 19:18:04 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (162416⭐ Python) | [reels/reel_9184_Graphify-Labs-graphify](reels/reel_9184_Graphify-Labs-graphify) |

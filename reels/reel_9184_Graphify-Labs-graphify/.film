@@ -1,0 +1,24 @@
+{
+  "reel_number": 9184,
+  "recorded": "2026-12-18 19:18:04 UTC",
+  "repository": {
+    "full_name": "Graphify-Labs/graphify",
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "clone_url": "https://github.com/Graphify-Labs/graphify.git",
+    "stars": 162416,
+    "language": "Python",
+    "size_kb": 39317
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "full",
+    "size_mb": 38,
+    "duration_seconds": 3.247221
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 162416 stars."
+  }
+}
