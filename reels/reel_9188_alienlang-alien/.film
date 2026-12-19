@@ -1,0 +1,24 @@
+{
+  "reel_number": 9188,
+  "recorded": "2026-12-19 13:36:08 UTC",
+  "repository": {
+    "full_name": "alienlang/alien",
+    "url": "https://github.com/alienlang/alien",
+    "clone_url": "https://github.com/alienlang/alien.git",
+    "stars": 246,
+    "language": "Common Lisp",
+    "size_kb": 1828539
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "readme_only",
+    "size_mb": 1785,
+    "duration_seconds": 0.000112
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": "Common Lisp",
+    "director_note": "A Common Lisp repository. 246 stars."
+  }
+}
