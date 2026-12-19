@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9189 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python · ⭐ 505k | 2026-12-19 |
+| #9190 | [shapekaisersnatch/the-sims4-dlc-updater](https://github.com/shapekaisersnatch/the-sims4-dlc-updater) | None · ⭐ 126 | 2026-12-19 |
 ---
 
 ## 🎭 Selection Process
@@ -9277,3 +9277,4 @@ If you need permission, you're thinking too much.
 | 9187 | 2026-12-19 07:34:06 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (347589⭐ None) | [reels/reel_9187_awesome-selfhosted-awesome-selfhosted](reels/reel_9187_awesome-selfhosted-awesome-selfhosted) |
 | 9188 | 2026-12-19 13:36:08 | [alienlang/alien](https://github.com/alienlang/alien) | ✅ readme_only (246⭐ Common Lisp) | [reels/reel_9188_alienlang-alien](reels/reel_9188_alienlang-alien) |
 | 9189 | 2026-12-19 17:55:10 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (505497⭐ Python) | [reels/reel_9189_public-apis-public-apis](reels/reel_9189_public-apis-public-apis) |
+| 9190 | 2026-12-19 20:52:29 | [shapekaisersnatch/the-sims4-dlc-updater](https://github.com/shapekaisersnatch/the-sims4-dlc-updater) | ✅ full (126⭐ None) | [reels/reel_9190_shapekaisersnatch-the-sims4-dlc-updater](reels/reel_9190_shapekaisersnatch-the-sims4-dlc-updater) |
