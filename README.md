@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9186 | [alexndrabarnes/log-parser](https://github.com/alexndrabarnes/log-parser) | Python · ⭐ 18 | 2026-12-19 |
+| #9187 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | None · ⭐ 347k | 2026-12-19 |
 ---
 
 ## 🎭 Selection Process
@@ -9274,3 +9274,4 @@ If you need permission, you're thinking too much.
 | 9184 | 2026-12-18 19:18:04 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (162416⭐ Python) | [reels/reel_9184_Graphify-Labs-graphify](reels/reel_9184_Graphify-Labs-graphify) |
 | 9185 | 2026-12-18 22:58:05 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ✅ full (130976⭐ TypeScript) | [reels/reel_9185_shadcn-ui-ui](reels/reel_9185_shadcn-ui-ui) |
 | 9186 | 2026-12-19 01:57:00 | [alexndrabarnes/log-parser](https://github.com/alexndrabarnes/log-parser) | ✅ full (18⭐ Python) | [reels/reel_9186_alexndrabarnes-log-parser](reels/reel_9186_alexndrabarnes-log-parser) |
+| 9187 | 2026-12-19 07:34:06 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ✅ full (347589⭐ None) | [reels/reel_9187_awesome-selfhosted-awesome-selfhosted](reels/reel_9187_awesome-selfhosted-awesome-selfhosted) |
