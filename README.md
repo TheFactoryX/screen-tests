@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9193 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python · ⭐ 152k | 2026-12-20 |
+| #9194 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python · ⭐ 163k | 2026-12-20 |
 ---
 
 ## 🎭 Selection Process
@@ -9281,3 +9281,4 @@ If you need permission, you're thinking too much.
 | 9191 | 2026-12-19 23:43:05 | [gy15901580825/Argus](https://github.com/gy15901580825/Argus) | ✅ full (230⭐ Python) | [reels/reel_9191_gy15901580825-Argus](reels/reel_9191_gy15901580825-Argus) |
 | 9192 | 2026-12-20 02:24:57 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (570064⭐ Markdown) | [reels/reel_9192_codecrafters-io-build-your-own-x](reels/reel_9192_codecrafters-io-build-your-own-x) |
 | 9193 | 2026-12-20 08:34:23 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (152122⭐ Python) | [reels/reel_9193_Comfy-Org-ComfyUI](reels/reel_9193_Comfy-Org-ComfyUI) |
+| 9194 | 2026-12-20 14:51:42 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (163054⭐ Python) | [reels/reel_9194_Graphify-Labs-graphify](reels/reel_9194_Graphify-Labs-graphify) |
