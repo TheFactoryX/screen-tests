@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9195 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript · ⭐ 325k | 2026-12-20 |
+| #9196 | [siyuan-note/bazaar](https://github.com/siyuan-note/bazaar) | Go · ⭐ 272 | 2026-12-20 |
 ---
 
 ## 🎭 Selection Process
@@ -9283,3 +9283,4 @@ If you need permission, you're thinking too much.
 | 9193 | 2026-12-20 08:34:23 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (152122⭐ Python) | [reels/reel_9193_Comfy-Org-ComfyUI](reels/reel_9193_Comfy-Org-ComfyUI) |
 | 9194 | 2026-12-20 14:51:42 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (163054⭐ Python) | [reels/reel_9194_Graphify-Labs-graphify](reels/reel_9194_Graphify-Labs-graphify) |
 | 9195 | 2026-12-20 19:01:12 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (325640⭐ JavaScript) | [reels/reel_9195_affaan-m-ECC](reels/reel_9195_affaan-m-ECC) |
+| 9196 | 2026-12-20 22:21:35 | [siyuan-note/bazaar](https://github.com/siyuan-note/bazaar) | ✅ shallow (272⭐ Go) | [reels/reel_9196_siyuan-note-bazaar](reels/reel_9196_siyuan-note-bazaar) |
