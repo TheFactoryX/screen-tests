@@ -1,0 +1,24 @@
+{
+  "reel_number": 9197,
+  "recorded": "2026-12-21 01:27:21 UTC",
+  "repository": {
+    "full_name": "lobu-ai/lobu",
+    "url": "https://github.com/lobu-ai/lobu",
+    "clone_url": "https://github.com/lobu-ai/lobu.git",
+    "stars": 244,
+    "language": "TypeScript",
+    "size_kb": 547461
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "readme_only",
+    "size_mb": 534,
+    "duration_seconds": 0.000166
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 244 stars."
+  }
+}

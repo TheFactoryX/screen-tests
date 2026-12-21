@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9196 | [siyuan-note/bazaar](https://github.com/siyuan-note/bazaar) | Go · ⭐ 272 | 2026-12-20 |
+| #9197 | [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | TypeScript · ⭐ 244 | 2026-12-21 |
 ---
 
 ## 🎭 Selection Process
@@ -9284,3 +9284,4 @@ If you need permission, you're thinking too much.
 | 9194 | 2026-12-20 14:51:42 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (163054⭐ Python) | [reels/reel_9194_Graphify-Labs-graphify](reels/reel_9194_Graphify-Labs-graphify) |
 | 9195 | 2026-12-20 19:01:12 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (325640⭐ JavaScript) | [reels/reel_9195_affaan-m-ECC](reels/reel_9195_affaan-m-ECC) |
 | 9196 | 2026-12-20 22:21:35 | [siyuan-note/bazaar](https://github.com/siyuan-note/bazaar) | ✅ shallow (272⭐ Go) | [reels/reel_9196_siyuan-note-bazaar](reels/reel_9196_siyuan-note-bazaar) |
+| 9197 | 2026-12-21 01:27:21 | [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | ✅ readme_only (244⭐ TypeScript) | [reels/reel_9197_lobu-ai-lobu](reels/reel_9197_lobu-ai-lobu) |
