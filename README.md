@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9197 | [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | TypeScript · ⭐ 244 | 2026-12-21 |
+| #9198 | [pierreaubert/gpui-toolkit](https://github.com/pierreaubert/gpui-toolkit) | Rust · ⭐ 112 | 2026-12-21 |
 ---
 
 ## 🎭 Selection Process
@@ -9285,3 +9285,4 @@ If you need permission, you're thinking too much.
 | 9195 | 2026-12-20 19:01:12 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (325640⭐ JavaScript) | [reels/reel_9195_affaan-m-ECC](reels/reel_9195_affaan-m-ECC) |
 | 9196 | 2026-12-20 22:21:35 | [siyuan-note/bazaar](https://github.com/siyuan-note/bazaar) | ✅ shallow (272⭐ Go) | [reels/reel_9196_siyuan-note-bazaar](reels/reel_9196_siyuan-note-bazaar) |
 | 9197 | 2026-12-21 01:27:21 | [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | ✅ readme_only (244⭐ TypeScript) | [reels/reel_9197_lobu-ai-lobu](reels/reel_9197_lobu-ai-lobu) |
+| 9198 | 2026-12-21 07:43:01 | [pierreaubert/gpui-toolkit](https://github.com/pierreaubert/gpui-toolkit) | ✅ full (112⭐ Rust) | [reels/reel_9198_pierreaubert-gpui-toolkit](reels/reel_9198_pierreaubert-gpui-toolkit) |

@@ -1,0 +1,24 @@
+{
+  "reel_number": 9198,
+  "recorded": "2026-12-21 07:43:01 UTC",
+  "repository": {
+    "full_name": "pierreaubert/gpui-toolkit",
+    "url": "https://github.com/pierreaubert/gpui-toolkit",
+    "clone_url": "https://github.com/pierreaubert/gpui-toolkit.git",
+    "stars": 112,
+    "language": "Rust",
+    "size_kb": 100538
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "full",
+    "size_mb": 98,
+    "duration_seconds": 3.896082
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": "Rust",
+    "director_note": "A Rust repository. 112 stars."
+  }
+}
