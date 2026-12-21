@@ -1,0 +1,24 @@
+{
+  "reel_number": 9199,
+  "recorded": "2026-12-21 17:14:41 UTC",
+  "repository": {
+    "full_name": "WTFAcademy/WTF-Dapp",
+    "url": "https://github.com/WTFAcademy/WTF-Dapp",
+    "clone_url": "https://github.com/WTFAcademy/WTF-Dapp.git",
+    "stars": 666,
+    "language": "Solidity",
+    "size_kb": 36860
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "full",
+    "size_mb": 35,
+    "duration_seconds": 1.055504
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": "Solidity",
+    "director_note": "A Solidity repository. 666 stars."
+  }
+}
