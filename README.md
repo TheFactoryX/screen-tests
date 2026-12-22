@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9201 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python · ⭐ 163k | 2026-12-22 |
+| #9202 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript · ⭐ 326k | 2026-12-22 |
 ---
 
 ## 🎭 Selection Process
@@ -9289,3 +9289,4 @@ If you need permission, you're thinking too much.
 | 9199 | 2026-12-21 17:14:41 | [WTFAcademy/WTF-Dapp](https://github.com/WTFAcademy/WTF-Dapp) | ✅ full (666⭐ Solidity) | [reels/reel_9199_WTFAcademy-WTF-Dapp](reels/reel_9199_WTFAcademy-WTF-Dapp) |
 | 9200 | 2026-12-21 23:37:33 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ✅ full (166504⭐ Rust) | [reels/reel_9200_clash-verge-rev-clash-verge-rev](reels/reel_9200_clash-verge-rev-clash-verge-rev) |
 | 9201 | 2026-12-22 04:15:55 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ✅ full (163662⭐ Python) | [reels/reel_9201_Graphify-Labs-graphify](reels/reel_9201_Graphify-Labs-graphify) |
+| 9202 | 2026-12-22 11:56:36 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (326585⭐ JavaScript) | [reels/reel_9202_affaan-m-ECC](reels/reel_9202_affaan-m-ECC) |
