@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9206 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown · ⭐ 570k | 2026-12-23 |
+| #9207 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Python · ⭐ 188k | 2026-12-23 |
 ---
 
 ## 🎭 Selection Process
@@ -9294,3 +9294,4 @@ If you need permission, you're thinking too much.
 | 9204 | 2026-12-22 23:39:41 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (505955⭐ Python) | [reels/reel_9204_public-apis-public-apis](reels/reel_9204_public-apis-public-apis) |
 | 9205 | 2026-12-23 03:39:36 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (217604⭐ Python) | [reels/reel_9205_yt-dlp-yt-dlp](reels/reel_9205_yt-dlp-yt-dlp) |
 | 9206 | 2026-12-23 10:55:55 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (570677⭐ Markdown) | [reels/reel_9206_codecrafters-io-build-your-own-x](reels/reel_9206_codecrafters-io-build-your-own-x) |
+| 9207 | 2026-12-23 17:44:13 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188689⭐ Python) | [reels/reel_9207_Significant-Gravitas-AutoGPT](reels/reel_9207_Significant-Gravitas-AutoGPT) |
