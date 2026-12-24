@@ -1,0 +1,24 @@
+{
+  "reel_number": 9212,
+  "recorded": "2026-12-24 21:37:03 UTC",
+  "repository": {
+    "full_name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "clone_url": "https://github.com/public-apis/public-apis.git",
+    "stars": 506189,
+    "language": "Python",
+    "size_kb": 25040
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "full",
+    "size_mb": 24,
+    "duration_seconds": 2.390551
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 506189 stars."
+  }
+}

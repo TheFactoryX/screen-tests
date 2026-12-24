@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9211 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python · ⭐ 135k | 2026-12-24 |
+| #9212 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Python · ⭐ 506k | 2026-12-24 |
 ---
 
 ## 🎭 Selection Process
@@ -9299,3 +9299,4 @@ If you need permission, you're thinking too much.
 | 9209 | 2026-12-24 02:43:04 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188699⭐ Python) | [reels/reel_9209_Significant-Gravitas-AutoGPT](reels/reel_9209_Significant-Gravitas-AutoGPT) |
 | 9210 | 2026-12-24 09:26:58 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ✅ readme_only (215306⭐ TypeScript) | [reels/reel_9210_n8n-io-n8n](reels/reel_9210_n8n-io-n8n) |
 | 9211 | 2026-12-24 16:43:50 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ✅ shallow (135091⭐ Python) | [reels/reel_9211_debpalash-VoiceStudio](reels/reel_9211_debpalash-VoiceStudio) |
+| 9212 | 2026-12-24 21:37:03 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (506189⭐ Python) | [reels/reel_9212_public-apis-public-apis](reels/reel_9212_public-apis-public-apis) |
