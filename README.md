@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9208 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript · ⭐ 299k | 2026-12-23 |
+| #9209 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Python · ⭐ 188k | 2026-12-24 |
 ---
 
 ## 🎭 Selection Process
@@ -9296,3 +9296,4 @@ If you need permission, you're thinking too much.
 | 9206 | 2026-12-23 10:55:55 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (570677⭐ Markdown) | [reels/reel_9206_codecrafters-io-build-your-own-x](reels/reel_9206_codecrafters-io-build-your-own-x) |
 | 9207 | 2026-12-23 17:44:13 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188689⭐ Python) | [reels/reel_9207_Significant-Gravitas-AutoGPT](reels/reel_9207_Significant-Gravitas-AutoGPT) |
 | 9208 | 2026-12-23 22:15:16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (299275⭐ TypeScript) | [reels/reel_9208_deepseek-ai-deepseek-harness](reels/reel_9208_deepseek-ai-deepseek-harness) |
+| 9209 | 2026-12-24 02:43:04 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188699⭐ Python) | [reels/reel_9209_Significant-Gravitas-AutoGPT](reels/reel_9209_Significant-Gravitas-AutoGPT) |
