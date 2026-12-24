@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9209 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Python · ⭐ 188k | 2026-12-24 |
+| #9210 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript · ⭐ 215k | 2026-12-24 |
 ---
 
 ## 🎭 Selection Process
@@ -9297,3 +9297,4 @@ If you need permission, you're thinking too much.
 | 9207 | 2026-12-23 17:44:13 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188689⭐ Python) | [reels/reel_9207_Significant-Gravitas-AutoGPT](reels/reel_9207_Significant-Gravitas-AutoGPT) |
 | 9208 | 2026-12-23 22:15:16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (299275⭐ TypeScript) | [reels/reel_9208_deepseek-ai-deepseek-harness](reels/reel_9208_deepseek-ai-deepseek-harness) |
 | 9209 | 2026-12-24 02:43:04 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188699⭐ Python) | [reels/reel_9209_Significant-Gravitas-AutoGPT](reels/reel_9209_Significant-Gravitas-AutoGPT) |
+| 9210 | 2026-12-24 09:26:58 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ✅ readme_only (215306⭐ TypeScript) | [reels/reel_9210_n8n-io-n8n](reels/reel_9210_n8n-io-n8n) |

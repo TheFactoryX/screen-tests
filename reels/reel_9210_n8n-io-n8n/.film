@@ -1,0 +1,24 @@
+{
+  "reel_number": 9210,
+  "recorded": "2026-12-24 09:26:58 UTC",
+  "repository": {
+    "full_name": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "clone_url": "https://github.com/n8n-io/n8n.git",
+    "stars": 215306,
+    "language": "TypeScript",
+    "size_kb": 1075978
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "readme_only",
+    "size_mb": 1050,
+    "duration_seconds": 0.000126
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 215306 stars."
+  }
+}
