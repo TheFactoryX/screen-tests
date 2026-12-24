@@ -1,0 +1,24 @@
+{
+  "reel_number": 9211,
+  "recorded": "2026-12-24 16:43:50 UTC",
+  "repository": {
+    "full_name": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "clone_url": "https://github.com/debpalash/VoiceStudio.git",
+    "stars": 135091,
+    "language": "Python",
+    "size_kb": 263559
+  },
+  "capture": {
+    "strategy": "classic",
+    "method": "shallow",
+    "size_mb": 257,
+    "duration_seconds": 2.348859
+  },
+  "review": {
+    "category": "classic",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 135091 stars."
+  }
+}
