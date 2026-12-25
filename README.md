@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9215 | [tpn/perfecthash](https://github.com/tpn/perfecthash) | C · ⭐ 100 | 2026-12-25 |
+| #9216 | [theHamdiz/mandara](https://github.com/theHamdiz/mandara) | Rust · ⭐ 309 | 2026-12-25 |
 ---
 
 ## 🎭 Selection Process
@@ -9303,3 +9303,4 @@ If you need permission, you're thinking too much.
 | 9213 | 2026-12-25 01:50:50 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ✅ full (243040⭐ None) | [reels/reel_9213_multica-ai-andrej-karpathy-skills](reels/reel_9213_multica-ai-andrej-karpathy-skills) |
 | 9214 | 2026-12-25 08:33:51 | [stablyai/orca](https://github.com/stablyai/orca) | ✅ readme_only (212092⭐ TypeScript) | [reels/reel_9214_stablyai-orca](reels/reel_9214_stablyai-orca) |
 | 9215 | 2026-12-25 15:59:06 | [tpn/perfecthash](https://github.com/tpn/perfecthash) | ✅ full (100⭐ C) | [reels/reel_9215_tpn-perfecthash](reels/reel_9215_tpn-perfecthash) |
+| 9216 | 2026-12-25 21:14:13 | [theHamdiz/mandara](https://github.com/theHamdiz/mandara) | ✅ shallow (309⭐ Rust) | [reels/reel_9216_theHamdiz-mandara](reels/reel_9216_theHamdiz-mandara) |
