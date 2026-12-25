@@ -1,0 +1,24 @@
+{
+  "reel_number": 9214,
+  "recorded": "2026-12-25 08:33:51 UTC",
+  "repository": {
+    "full_name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "clone_url": "https://github.com/stablyai/orca.git",
+    "stars": 212092,
+    "language": "TypeScript",
+    "size_kb": 6189894
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "readme_only",
+    "size_mb": 6044,
+    "duration_seconds": 0.000131
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "TypeScript",
+    "director_note": "A TypeScript repository. 212092 stars."
+  }
+}
