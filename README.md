@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9214 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript · ⭐ 212k | 2026-12-25 |
+| #9215 | [tpn/perfecthash](https://github.com/tpn/perfecthash) | C · ⭐ 100 | 2026-12-25 |
 ---
 
 ## 🎭 Selection Process
@@ -9302,3 +9302,4 @@ If you need permission, you're thinking too much.
 | 9212 | 2026-12-24 21:37:03 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | ✅ full (506189⭐ Python) | [reels/reel_9212_public-apis-public-apis](reels/reel_9212_public-apis-public-apis) |
 | 9213 | 2026-12-25 01:50:50 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ✅ full (243040⭐ None) | [reels/reel_9213_multica-ai-andrej-karpathy-skills](reels/reel_9213_multica-ai-andrej-karpathy-skills) |
 | 9214 | 2026-12-25 08:33:51 | [stablyai/orca](https://github.com/stablyai/orca) | ✅ readme_only (212092⭐ TypeScript) | [reels/reel_9214_stablyai-orca](reels/reel_9214_stablyai-orca) |
+| 9215 | 2026-12-25 15:59:06 | [tpn/perfecthash](https://github.com/tpn/perfecthash) | ✅ full (100⭐ C) | [reels/reel_9215_tpn-perfecthash](reels/reel_9215_tpn-perfecthash) |
