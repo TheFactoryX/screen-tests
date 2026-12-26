@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9218 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | Python · ⭐ 157k | 2026-12-26 |
+| #9219 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | Python · ⭐ 292k | 2026-12-26 |
 ---
 
 ## 🎭 Selection Process
@@ -9306,3 +9306,4 @@ If you need permission, you're thinking too much.
 | 9216 | 2026-12-25 21:14:13 | [theHamdiz/mandara](https://github.com/theHamdiz/mandara) | ✅ shallow (309⭐ Rust) | [reels/reel_9216_theHamdiz-mandara](reels/reel_9216_theHamdiz-mandara) |
 | 9217 | 2026-12-26 01:15:08 | [lorien/awesome-reticulum](https://github.com/lorien/awesome-reticulum) | ✅ full (196⭐ None) | [reels/reel_9217_lorien-awesome-reticulum](reels/reel_9217_lorien-awesome-reticulum) |
 | 9218 | 2026-12-26 07:20:38 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157508⭐ Python) | [reels/reel_9218_langflow-ai-langflow](reels/reel_9218_langflow-ai-langflow) |
+| 9219 | 2026-12-26 14:22:15 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (292357⭐ Python) | [reels/reel_9219_practical-tutorials-project-based-learning](reels/reel_9219_practical-tutorials-project-based-learning) |
