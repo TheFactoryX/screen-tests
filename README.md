@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9217 | [lorien/awesome-reticulum](https://github.com/lorien/awesome-reticulum) | None · ⭐ 196 | 2026-12-26 |
+| #9218 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | Python · ⭐ 157k | 2026-12-26 |
 ---
 
 ## 🎭 Selection Process
@@ -9305,3 +9305,4 @@ If you need permission, you're thinking too much.
 | 9215 | 2026-12-25 15:59:06 | [tpn/perfecthash](https://github.com/tpn/perfecthash) | ✅ full (100⭐ C) | [reels/reel_9215_tpn-perfecthash](reels/reel_9215_tpn-perfecthash) |
 | 9216 | 2026-12-25 21:14:13 | [theHamdiz/mandara](https://github.com/theHamdiz/mandara) | ✅ shallow (309⭐ Rust) | [reels/reel_9216_theHamdiz-mandara](reels/reel_9216_theHamdiz-mandara) |
 | 9217 | 2026-12-26 01:15:08 | [lorien/awesome-reticulum](https://github.com/lorien/awesome-reticulum) | ✅ full (196⭐ None) | [reels/reel_9217_lorien-awesome-reticulum](reels/reel_9217_lorien-awesome-reticulum) |
+| 9218 | 2026-12-26 07:20:38 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | ✅ readme_only (157508⭐ Python) | [reels/reel_9218_langflow-ai-langflow](reels/reel_9218_langflow-ai-langflow) |
