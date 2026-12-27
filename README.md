@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9224 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript · ⭐ 301k | 2026-12-27 |
+| #9225 | [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | None · ⭐ 121 | 2026-12-27 |
 ---
 
 ## 🎭 Selection Process
@@ -9312,3 +9312,4 @@ If you need permission, you're thinking too much.
 | 9222 | 2026-12-27 01:55:42 | [william-wei-zhu/opencities](https://github.com/william-wei-zhu/opencities) | ✅ readme_only (127⭐ JavaScript) | [reels/reel_9222_william-wei-zhu-opencities](reels/reel_9222_william-wei-zhu-opencities) |
 | 9223 | 2026-12-27 08:13:59 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (292400⭐ Python) | [reels/reel_9223_practical-tutorials-project-based-learning](reels/reel_9223_practical-tutorials-project-based-learning) |
 | 9224 | 2026-12-27 15:24:15 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (301041⭐ TypeScript) | [reels/reel_9224_deepseek-ai-deepseek-harness](reels/reel_9224_deepseek-ai-deepseek-harness) |
+| 9225 | 2026-12-27 19:56:02 | [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | ✅ readme_only (121⭐ None) | [reels/reel_9225_hproxy-com-free-proxy-list](reels/reel_9225_hproxy-com-free-proxy-list) |

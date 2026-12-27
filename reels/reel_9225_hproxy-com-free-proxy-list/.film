@@ -1,0 +1,24 @@
+{
+  "reel_number": 9225,
+  "recorded": "2026-12-27 19:56:02 UTC",
+  "repository": {
+    "full_name": "hproxy-com/free-proxy-list",
+    "url": "https://github.com/hproxy-com/free-proxy-list",
+    "clone_url": "https://github.com/hproxy-com/free-proxy-list.git",
+    "stars": 121,
+    "language": null,
+    "size_kb": 9107185
+  },
+  "capture": {
+    "strategy": "indie",
+    "method": "readme_only",
+    "size_mb": 8893,
+    "duration_seconds": 0.000123
+  },
+  "review": {
+    "category": "indie",
+    "runtime": "Captured at a moment in time",
+    "genre": null,
+    "director_note": "A None repository. 121 stars."
+  }
+}
