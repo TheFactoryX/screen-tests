@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9221 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | Python · ⭐ 292k | 2026-12-26 |
+| #9222 | [william-wei-zhu/opencities](https://github.com/william-wei-zhu/opencities) | JavaScript · ⭐ 127 | 2026-12-27 |
 ---
 
 ## 🎭 Selection Process
@@ -9309,3 +9309,4 @@ If you need permission, you're thinking too much.
 | 9219 | 2026-12-26 14:22:15 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (292357⭐ Python) | [reels/reel_9219_practical-tutorials-project-based-learning](reels/reel_9219_practical-tutorials-project-based-learning) |
 | 9220 | 2026-12-26 18:59:46 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (218589⭐ Python) | [reels/reel_9220_yt-dlp-yt-dlp](reels/reel_9220_yt-dlp-yt-dlp) |
 | 9221 | 2026-12-26 22:41:17 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ✅ full (292383⭐ Python) | [reels/reel_9221_practical-tutorials-project-based-learning](reels/reel_9221_practical-tutorials-project-based-learning) |
+| 9222 | 2026-12-27 01:55:42 | [william-wei-zhu/opencities](https://github.com/william-wei-zhu/opencities) | ✅ readme_only (127⭐ JavaScript) | [reels/reel_9222_william-wei-zhu-opencities](reels/reel_9222_william-wei-zhu-opencities) |
