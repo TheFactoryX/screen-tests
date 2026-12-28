@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9226 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | Svelte · ⭐ 162k | 2026-12-27 |
+| #9227 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript · ⭐ 215k | 2026-12-28 |
 ---
 
 ## 🎭 Selection Process
@@ -9314,3 +9314,4 @@ If you need permission, you're thinking too much.
 | 9224 | 2026-12-27 15:24:15 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (301041⭐ TypeScript) | [reels/reel_9224_deepseek-ai-deepseek-harness](reels/reel_9224_deepseek-ai-deepseek-harness) |
 | 9225 | 2026-12-27 19:56:02 | [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | ✅ readme_only (121⭐ None) | [reels/reel_9225_hproxy-com-free-proxy-list](reels/reel_9225_hproxy-com-free-proxy-list) |
 | 9226 | 2026-12-27 23:30:21 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ✅ readme_only (162258⭐ Svelte) | [reels/reel_9226_open-webui-open-webui](reels/reel_9226_open-webui-open-webui) |
+| 9227 | 2026-12-28 03:19:31 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ✅ readme_only (215770⭐ TypeScript) | [reels/reel_9227_n8n-io-n8n](reels/reel_9227_n8n-io-n8n) |
