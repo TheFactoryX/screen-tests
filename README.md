@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9231 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python · ⭐ 219k | 2026-12-29 |
+| #9232 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Python · ⭐ 188k | 2026-12-29 |
 ---
 
 ## 🎭 Selection Process
@@ -9319,3 +9319,4 @@ If you need permission, you're thinking too much.
 | 9229 | 2026-12-28 22:26:29 | [Krugaroo/CanvasClock](https://github.com/Krugaroo/CanvasClock) | ✅ full (20⭐ JavaScript) | [reels/reel_9229_Krugaroo-CanvasClock](reels/reel_9229_Krugaroo-CanvasClock) |
 | 9230 | 2026-12-29 04:20:21 | [sysevol-ai/CodeNib](https://github.com/sysevol-ai/CodeNib) | ✅ full (113⭐ Python) | [reels/reel_9230_sysevol-ai-CodeNib](reels/reel_9230_sysevol-ai-CodeNib) |
 | 9231 | 2026-12-29 12:55:28 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ✅ full (219293⭐ Python) | [reels/reel_9231_yt-dlp-yt-dlp](reels/reel_9231_yt-dlp-yt-dlp) |
+| 9232 | 2026-12-29 20:37:08 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ✅ readme_only (188821⭐ Python) | [reels/reel_9232_Significant-Gravitas-AutoGPT](reels/reel_9232_Significant-Gravitas-AutoGPT) |
