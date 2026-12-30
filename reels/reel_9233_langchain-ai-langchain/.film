@@ -1,0 +1,24 @@
+{
+  "reel_number": 9233,
+  "recorded": "2026-12-30 01:37:43 UTC",
+  "repository": {
+    "full_name": "langchain-ai/langchain",
+    "url": "https://github.com/langchain-ai/langchain",
+    "clone_url": "https://github.com/langchain-ai/langchain.git",
+    "stars": 151334,
+    "language": "Python",
+    "size_kb": 652157
+  },
+  "capture": {
+    "strategy": "trending",
+    "method": "readme_only",
+    "size_mb": 636,
+    "duration_seconds": 0.000109
+  },
+  "review": {
+    "category": "trending",
+    "runtime": "Captured at a moment in time",
+    "genre": "Python",
+    "director_note": "A Python repository. 151334 stars."
+  }
+}
