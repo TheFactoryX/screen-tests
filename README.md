@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9239 | [paralax/awesome-cybersecurity-internships](https://github.com/paralax/awesome-cybersecurity-internships) | None · ⭐ 587 | 2026-12-31 |
+| #9240 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript · ⭐ 303k | 2026-12-31 |
 ---
 
 ## 🎭 Selection Process
@@ -9327,3 +9327,4 @@ If you need permission, you're thinking too much.
 | 9237 | 2026-12-31 02:58:25 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ✅ readme_only (216090⭐ TypeScript) | [reels/reel_9237_n8n-io-n8n](reels/reel_9237_n8n-io-n8n) |
 | 9238 | 2026-12-31 10:28:29 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (572506⭐ Markdown) | [reels/reel_9238_codecrafters-io-build-your-own-x](reels/reel_9238_codecrafters-io-build-your-own-x) |
 | 9239 | 2026-12-31 18:02:01 | [paralax/awesome-cybersecurity-internships](https://github.com/paralax/awesome-cybersecurity-internships) | ✅ full (587⭐ None) | [reels/reel_9239_paralax-awesome-cybersecurity-internships](reels/reel_9239_paralax-awesome-cybersecurity-internships) |
+| 9240 | 2026-12-31 23:35:20 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (303390⭐ TypeScript) | [reels/reel_9240_deepseek-ai-deepseek-harness](reels/reel_9240_deepseek-ai-deepseek-harness) |
