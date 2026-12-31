@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9236 | [macchinina/layby](https://github.com/macchinina/layby) | JavaScript · ⭐ 131 | 2026-12-30 |
+| #9237 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript · ⭐ 216k | 2026-12-31 |
 ---
 
 ## 🎭 Selection Process
@@ -9324,3 +9324,4 @@ If you need permission, you're thinking too much.
 | 9234 | 2026-12-30 08:40:18 | [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | ✅ full (129610⭐ None) | [reels/reel_9234_Hack-with-Github-Awesome-Hacking](reels/reel_9234_Hack-with-Github-Awesome-Hacking) |
 | 9235 | 2026-12-30 16:32:46 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ✅ full (332074⭐ JavaScript) | [reels/reel_9235_affaan-m-ECC](reels/reel_9235_affaan-m-ECC) |
 | 9236 | 2026-12-30 22:29:59 | [macchinina/layby](https://github.com/macchinina/layby) | ✅ full (131⭐ JavaScript) | [reels/reel_9236_macchinina-layby](reels/reel_9236_macchinina-layby) |
+| 9237 | 2026-12-31 02:58:25 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ✅ readme_only (216090⭐ TypeScript) | [reels/reel_9237_n8n-io-n8n](reels/reel_9237_n8n-io-n8n) |
