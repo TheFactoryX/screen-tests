@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9240 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript · ⭐ 303k | 2026-12-31 |
+| #9241 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ · ⭐ 141k | 2027-01-01 |
 ---
 
 ## 🎭 Selection Process
@@ -9328,3 +9328,4 @@ If you need permission, you're thinking too much.
 | 9238 | 2026-12-31 10:28:29 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (572506⭐ Markdown) | [reels/reel_9238_codecrafters-io-build-your-own-x](reels/reel_9238_codecrafters-io-build-your-own-x) |
 | 9239 | 2026-12-31 18:02:01 | [paralax/awesome-cybersecurity-internships](https://github.com/paralax/awesome-cybersecurity-internships) | ✅ full (587⭐ None) | [reels/reel_9239_paralax-awesome-cybersecurity-internships](reels/reel_9239_paralax-awesome-cybersecurity-internships) |
 | 9240 | 2026-12-31 23:35:20 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (303390⭐ TypeScript) | [reels/reel_9240_deepseek-ai-deepseek-harness](reels/reel_9240_deepseek-ai-deepseek-harness) |
+| 9241 | 2027-01-01 04:02:15 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ✅ readme_only (141460⭐ C++) | [reels/reel_9241_ggml-org-llama.cpp](reels/reel_9241_ggml-org-llama.cpp) |
