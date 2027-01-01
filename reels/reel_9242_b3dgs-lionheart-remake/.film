@@ -1,0 +1,24 @@
+{
+  "reel_number": 9242,
+  "recorded": "2027-01-01 12:47:31 UTC",
+  "repository": {
+    "full_name": "b3dgs/lionheart-remake",
+    "url": "https://github.com/b3dgs/lionheart-remake",
+    "clone_url": "https://github.com/b3dgs/lionheart-remake.git",
+    "stars": 92,
+    "language": "Java",
+    "size_kb": 183184
+  },
+  "capture": {
+    "strategy": "experimental",
+    "method": "shallow",
+    "size_mb": 178,
+    "duration_seconds": 2.406203
+  },
+  "review": {
+    "category": "experimental",
+    "runtime": "Captured at a moment in time",
+    "genre": "Java",
+    "director_note": "A Java repository. 92 stars."
+  }
+}
