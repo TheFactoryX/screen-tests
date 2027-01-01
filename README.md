@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9242 | [b3dgs/lionheart-remake](https://github.com/b3dgs/lionheart-remake) | Java · ⭐ 92 | 2027-01-01 |
+| #9243 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python · ⭐ 154k | 2027-01-01 |
 ---
 
 ## 🎭 Selection Process
@@ -9330,3 +9330,4 @@ If you need permission, you're thinking too much.
 | 9240 | 2026-12-31 23:35:20 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ readme_only (303390⭐ TypeScript) | [reels/reel_9240_deepseek-ai-deepseek-harness](reels/reel_9240_deepseek-ai-deepseek-harness) |
 | 9241 | 2027-01-01 04:02:15 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ✅ readme_only (141460⭐ C++) | [reels/reel_9241_ggml-org-llama.cpp](reels/reel_9241_ggml-org-llama.cpp) |
 | 9242 | 2027-01-01 12:47:31 | [b3dgs/lionheart-remake](https://github.com/b3dgs/lionheart-remake) | ✅ shallow (92⭐ Java) | [reels/reel_9242_b3dgs-lionheart-remake](reels/reel_9242_b3dgs-lionheart-remake) |
+| 9243 | 2027-01-01 20:39:44 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (154260⭐ Python) | [reels/reel_9243_Comfy-Org-ComfyUI](reels/reel_9243_Comfy-Org-ComfyUI) |
