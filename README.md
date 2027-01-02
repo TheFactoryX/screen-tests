@@ -25,7 +25,7 @@ Camera #0 never stops. Every 15 minutes. New film. New reel.
 
 | Reel | Subject | Genre | Recorded |
 |------|---------|-------|----------|
-| #9244 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown · ⭐ 572k | 2027-01-02 |
+| #9245 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | Python · ⭐ 151k | 2027-01-02 |
 ---
 
 ## 🎭 Selection Process
@@ -9332,3 +9332,4 @@ If you need permission, you're thinking too much.
 | 9242 | 2027-01-01 12:47:31 | [b3dgs/lionheart-remake](https://github.com/b3dgs/lionheart-remake) | ✅ shallow (92⭐ Java) | [reels/reel_9242_b3dgs-lionheart-remake](reels/reel_9242_b3dgs-lionheart-remake) |
 | 9243 | 2027-01-01 20:39:44 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ✅ shallow (154260⭐ Python) | [reels/reel_9243_Comfy-Org-ComfyUI](reels/reel_9243_Comfy-Org-ComfyUI) |
 | 9244 | 2027-01-02 01:41:30 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ✅ full (572893⭐ Markdown) | [reels/reel_9244_codecrafters-io-build-your-own-x](reels/reel_9244_codecrafters-io-build-your-own-x) |
+| 9245 | 2027-01-02 08:30:52 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ✅ readme_only (151449⭐ Python) | [reels/reel_9245_langchain-ai-langchain](reels/reel_9245_langchain-ai-langchain) |
